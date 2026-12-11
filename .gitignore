@@ -7,8 +7,13 @@ venv/
 # Secrets - never commit tokens or passwords
 .env
 
-# Saved reports and editor files
+# Files VeriAPI creates while you use it
+saved_requests.json
+veriapi_report.json
+test-reports/
 reports/
 *.report.json
+
+# Editor files
 *.code-workspace
 .vscode/
