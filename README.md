@@ -2,6 +2,8 @@
 
 An interactive command-line tool for testing REST APIs, built by **Team Veritas** for the IT26210 (DEVASC) Alternative Assessment.
 
+Demo build fot the Team Veritas final video.
+
 Type a request at the prompt and VeriAPI sends it over HTTPS, works out whether the answer is JSON, XML or plain text, and prints a clear, colour-coded result. You can test responses with `expect` checks, save requests, read a network device's interfaces over **NETCONF**, and post test reports to a **Webex Teams** space. A **Jenkins** pipeline runs all unit tests on every commit and reports the result to Webex.
 
 ## Team
